@@ -1,0 +1,14 @@
+# Ignore large data files from this project
+*.pt
+*.npy
+
+# Ignore Python specific temporary files
+__pycache__/
+
+# Ignore virtual environment folders
+mech_interp_env/
+venv/
+
+# Ignore Jupyter and IDE specific files
+.ipynb_checkpoints/
+.DS_Store
